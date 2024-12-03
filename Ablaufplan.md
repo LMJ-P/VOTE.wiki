@@ -1,0 +1,5 @@
+# Zeitliche Verordnung und Abhängigkeiten der Working Packages
+
+# Visuelle Darstellung (z.B. Gantt)
+
+# Festmachen kritischer Zeitpunkte im Projektablauf
